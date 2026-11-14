@@ -6,10 +6,11 @@
 
 **[▶ Ver el rulebook](https://juliangdeveloper.github.io/opengame/)**
 
-<img src="assets/screenshot.png" alt="Primera sección del rulebook de opengame en el celular" width="320">
+<img src="assets/screenshot.png" alt="Rulebook de opengame en el celular, con el buscador arriba" width="320">
 
 ## Cómo se usa
 - Elige una parte: universo, personajes, elementos, skills, memorias, controles o la escena.
+- Escribe en el buscador para encontrar una skill, un elemento, un personaje u otra entrada del rulebook. No hace falta acento ni mayúscula; basta el comienzo de una palabra. Los resultados salen de a cinco, con anterior y siguiente, y al tocar uno se abre esa parte.
 - El texto sale del JSON de `rulebook/`. El mundo es un tapiz: caminar, mirar y lanzar un hechizo son skills.
 - El Guía existe entre mundos y entrega las skills. Al nacer, el personaje solo puede verlo.
 - Nueve elementos, un mismo pozo de puntos y el aguante limitan lo que se puede hacer.
@@ -22,7 +23,7 @@ Al abrirse guarda el progreso en `localStorage` (`meta.v1.opengame`), que lee el
 ## Licencia
 MIT
 
-Versión actual: `opengame v0.1.3`.
+Versión actual: `opengame v0.1.4`.
 
 ---
 

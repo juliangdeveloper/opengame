@@ -1,5 +1,5 @@
 export const APP_ID = "opengame";
-export const APP_VERSION = "0.1.3";
+export const APP_VERSION = "0.1.4";
 export const PROYECTO = Object.freeze({
   objetivo: "El juego es este rulebook: cada acción del mundo tejido es una skill, y el Guía entrega las siguientes.",
   fase: 2,
@@ -48,10 +48,16 @@ export const SECCIONES = Object.freeze([
   Object.freeze({ id: "escena", titulo: "Escena", archivos: Object.freeze(["rulebook/scenes/test_world.json"]) })
 ]);
 
+export const POR_PAGINA = 5;
+
 export const TEXT = Object.freeze({
   marca: "opengame",
   vacio: "Esta parte del rulebook no trae texto.",
   error: "No se pudo leer el rulebook.",
   fuerte: "Fuerte contra",
-  debil: "Débil contra"
+  debil: "Débil contra",
+  buscar: "Buscar",
+  nada: "Nada coincide.",
+  anterior: "Anterior",
+  siguiente: "Siguiente"
 });
