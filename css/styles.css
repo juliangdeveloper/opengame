@@ -40,7 +40,7 @@ h1 { margin: 0; font-size: 1.25rem; }
 h2 { margin: 4px 0 12px; font-size: 1.35rem; }
 h3 { margin: 16px 0 6px; font-size: 1.05rem; }
 p { margin: 0 0 10px; }
-.lore, .dim, .meta { color: var(--dim); }
+.lore, .meta { color: var(--dim); }
 .ficha { margin: 0 0 12px; padding: 12px; border: 1px solid var(--line); border-radius: 14px; background: var(--panel); }
 .ficha h3, .bloque h3 { margin-top: 0; }
 .pares { display: grid; grid-template-columns: minmax(88px, 34%) 1fr; gap: 6px 10px; margin: 0 0 12px; }
