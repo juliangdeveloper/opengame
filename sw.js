@@ -1,12 +1,12 @@
-const CACHE = "opengame-v0.1.5";
+const CACHE = "opengame-v0.1.6";
 const ASSETS = [
   "./",
   "./index.html",
-  "./css/styles.css?v=0.1.5",
+  "./css/styles.css?v=0.1.6",
   "./js/config.js",
   "./js/meta.js",
-  "./js/app.js?v=0.1.5",
-  "./manifest.json?v=0.1.5",
+  "./js/app.js?v=0.1.6",
+  "./manifest.json?v=0.1.6",
   "./favicon.svg",
   "./rulebook/rulebook.json",
   "./rulebook/universe/lore.json",

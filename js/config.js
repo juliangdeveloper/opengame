@@ -1,5 +1,5 @@
 export const APP_ID = "opengame";
-export const APP_VERSION = "0.1.5";
+export const APP_VERSION = "0.1.6";
 export const PROYECTO = Object.freeze({
   objetivo: "El juego es este rulebook: cada acción del mundo tejido es una skill, y el Guía entrega las siguientes.",
   fase: 2,
@@ -56,7 +56,6 @@ export const TEXT = Object.freeze({
   error: "No se pudo leer el rulebook.",
   fuerte: "Fuerte contra",
   debil: "Débil contra",
-  buscar: "Buscar",
   nada: "Nada coincide.",
   anterior: "Anterior",
   siguiente: "Siguiente"
