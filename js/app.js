@@ -79,8 +79,7 @@ const ETIQUETA = {
   formula: "Fórmula",
   formulas: "Fórmulas",
   bindings: "Controles",
-  default_gamepad: "Mando",
-  default_keyboard: "Teclado"
+  default_gamepad: "Mando"
 };
 
 function texto(valor) {
