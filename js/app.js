@@ -14,7 +14,6 @@ const OCULTOS = {
   controller: true,
   input_device_schema: true,
   position: true,
-  rotation: true,
   environment: true
 };
 
