@@ -302,7 +302,6 @@ function recoger(dato, seccion, lista, enLista) {
   });
 }
 
-let indice = null;
 let carga = null;
 let pagina = 0;
 let visibles = [];
@@ -333,7 +332,6 @@ function cargarIndice() {
       });
     });
     partes.forEach(function (p) { recoger(p.dato, p.sec, lista, Array.isArray(p.dato)); });
-    indice = lista;
     return lista;
   }).catch(function () {
     carga = null;
