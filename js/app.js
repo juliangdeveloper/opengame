@@ -18,7 +18,6 @@ const OCULTOS = {
 };
 
 const SALTAR = {
-  atoms: true,
   bindings: true,
   instances: true,
   combo_triggers: true,
